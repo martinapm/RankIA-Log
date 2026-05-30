@@ -86,4 +86,4 @@ Abre `http://localhost:4200` en tu navegador.
 
 ## 📄 Licencia
 
-Proyecto académico desarrollado como Trabajo de Fin de Ciclo del Grado Superior de Desarrollo de Aplicaciones Web (DAW) en el **Institut Foc**.
+Proyecto académico desarrollado como Trabajo de Fin de Ciclo del Grado Superior de Desarrollo de Aplicaciones Web (DAW) en el **Instituto Foc**.
